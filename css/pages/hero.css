@@ -1,0 +1,34 @@
+   .hero{
+    width: 100%;
+    min-height: 80vh;
+    background-image: linear-gradient(rgba(209, 209, 209, 0.55), rgba(44, 24, 16, 0.55)), url(../../asset/img/americano-ancho.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    gap: 1.2rem;
+   }
+
+   
+
+.hero h1 {
+  color: var(--color-white);
+  font-size: 3rem;
+  color: #d6d4d4;
+}
+
+.hero p {
+  color: var(--color-white);
+  max-width: 500px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}

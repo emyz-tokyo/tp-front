@@ -1,0 +1,31 @@
+.gallery-section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 2rem 3rem;
+}
+
+.cards-section {
+ background-image: linear-gradient(rgba(209, 209, 209, 0.55), rgba(44, 24, 16, 0.55)), url(../../asset/img/americano-ancho.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.gallery-item {
+  flex: 1 1 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.gallery-item:hover {
+  transform: scale(1.03);
+}

@@ -1,0 +1,55 @@
+.cards-section.c {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 1rem 2rem 3rem;
+}
+
+.cards-section {
+ background-image: linear-gradient(rgba(209, 209, 209, 0.55), rgba(44, 24, 16, 0.55)), url(../../asset/img/americano-ancho.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+}
+
+.cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.card {
+  background-color: var(--color-white);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  flex: 1 1 280px;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  flex: 1;
+}
+
+.card-body h3 {
+  color: var(--color-primary);
+}
+
+.card-body p {
+  flex: 1;
+  font-size: 0.95rem;
+}

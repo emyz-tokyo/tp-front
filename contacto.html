@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tattoo Emyz - Contacto</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+        <body class="contacto-page"></body>
+      <nav class="navbar">
+        <a href="./index.html" class="logo">
+          <i class="fa-solid fa-mug-hot"></i> Tattoo Emyz</a>
+        <ul class="nav-links">
+          <li><a href="./index.html"> Inicio </a></li>
+          <li><a href="./artistas.html"> Nuestros Artistas </a></li>
+          <li><a href="./galeria.html"> Galeria </a></li>
+          <li><a href="./contacto.html" class="active"> Contacto </a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <h1 class="page-title">Contacto</h1>
+      <section class="contact-section">
+        <form action="#" method="POST">
+          <div class="form-group">
+            <label for="name">Nombre completo</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Tu nombre"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="tunombre@ejemplo.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Teléfono</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+54 11 1234-5678"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="reason">Motivo de contacto</label>
+            <select id="reason" name="reason" required>
+              <option value="" disabled selected>Seleccioná una opción</option>
+              <option value="reserva">Reserva de turno</option>
+              <option value="eventos">Cotizar tatuaje</option>
+              <option value="trabajo">Asesoramiento</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>¿Es tu primera vez en Tatto Emyz</legend>
+            <div class="radio-group">
+              <div>
+                <input
+                  type="radio"
+                  id="first-yes"
+                  name="first-visit"
+                  value="si"
+                  required
+                />
+                <label for="first-yes">Sí</label>
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  id="first-no"
+                  name="first-visit"
+                  value="no"
+                  required
+                />
+                <label for="first-no">No</label>
+              </div>
+            </div>
+          </fieldset>
+          <div>
+            <fieldset>
+                <legend>¿Sos mayor de edad?</legend>
+                <div class="radio-group">
+                    <div>
+                <input
+                  type="radio"
+                  id="first-yes"
+                  name="first-visit"
+                  value="si"
+                  required
+                />
+                <label for="first-yes">Sí</label>
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  id="first-no"
+                  name="first-visit"
+                  value="no"
+                  required
+                />
+                <label for="first-no">No</label>
+                </div>
+            </fieldset>
+          </div>
+
+          <div class="form-group">
+            <label for="comment">Mensaje</label>
+            <textarea
+              id="comment"
+              name="comment"
+              placeholder="Contanos en qué te podemos ayudar..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-buttons">
+            <button type="submit" class="btn btn-primary">
+              Enviar mensaje
+            </button>
+            <button type="reset" class="btn btn-secondary">
+              Limpiar formulario
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+<div>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.934124541276!2d-58.39313532353097!3d-34.60582725761144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccac3c45377dd%3A0x862b86ae9a04342d!2sExperience%20Tattoo!5e0!3m2!1ses-419!2sar!4v1797993978178!5m2!1ses-419!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+    <footer>
+      <ul class="footer-nav">
+        <li><a href="./index.html"> Inicio </a></li>
+        <li><a href="./artistas.html"> Artistas </a></li>
+        <li><a href="./galeria.html"> Galeria </a></li>
+        <li><a href="./contacto.html"> Contacto </a></li>
+      </ul>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram"
+          ><i class="fa-brands fa-instagram"></i
+        ></a>
+        <a href="#" aria-label="Facebook"
+          ><i class="fa-brands fa-facebook"></i
+        ></a>
+      </div>
+      <p>&copy; 2026 Tatto Emyz. Todos los derechos reservados.</p>
+    </footer>
+  </body>
+</html>
